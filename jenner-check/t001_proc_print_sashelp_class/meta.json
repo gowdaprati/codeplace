@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proc_print_sashelp_class",
+  "source_file": "samplecode.sas",
+  "source_blob_sha": "13c27403dfab0297a378a3ccb4a19323b7e87918",
+  "source_commit": "5f7f952495016f54920a20fb89c51a003c0fb901",
+  "notes": "PROC PRINT of sashelp.class; script copied byte-identical, autoexec only caps obs at 100."
+}
